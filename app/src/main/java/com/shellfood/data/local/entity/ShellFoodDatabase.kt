@@ -9,7 +9,6 @@ import com.shellfood.data.local.dao.OrderDao
 import com.shellfood.data.local.entity.CartEntity
 import com.shellfood.data.local.entity.OrderEntity
 import com.shellfood.data.local.entity.OrderItemEntity
-
 @Database(
     entities = [
         CartEntity::class,

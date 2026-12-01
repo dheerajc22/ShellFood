@@ -218,7 +218,6 @@ fun CheckoutScreen(
         }
     }
 }
-
 @Composable
 private fun BillRow(
     label: String,

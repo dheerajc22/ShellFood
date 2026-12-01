@@ -1,4 +1,3 @@
-
 package com.shellfood.screens
 
 import android.widget.Toast
@@ -241,7 +240,6 @@ fun HomeScreen(
                     }
                 }
                 // CHECKOUT TAB
-
                 "Checkout" -> {
                     item {
                         CheckoutScreen(
@@ -250,19 +248,14 @@ fun HomeScreen(
                                 onTabSelected("Cart")
                             },
                             onPlaceOrder = { paymentMethod ->
-
                                 val cartItems = cartViewModel.cartItems.value
-
                                 if (cartItems.isNotEmpty()) {
-
                                     val subtotal = cartItems.sumOf {
                                         it.totalPrice
                                     }
-
                                     val deliveryFee = 30
                                     val tax = (subtotal * 0.05).roundToInt()
                                     val totalAmount = subtotal + deliveryFee + tax
-
                                     val order = Order(
                                         orderId = UUID.randomUUID()
                                             .toString()
@@ -276,7 +269,6 @@ fun HomeScreen(
                                         paymentMethod = paymentMethod,
                                         orderStatus = "Confirmed"
                                     )
-
                                     orderViewModel.placeOrder(
                                         order = order,
                                         onSuccess = {

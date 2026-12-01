@@ -24,7 +24,6 @@ fun CartScreen(
     cartViewModel: CartViewModel,
     onCheckoutClick: () -> Unit
 ) {
-    // Observe cart items from Room through CartViewModel
     val cartItems by cartViewModel.cartItems.collectAsState()
 
     val subtotal = cartItems.sumOf { it.totalPrice }
@@ -41,7 +40,6 @@ fun CartScreen(
             fontWeight = FontWeight.Bold,
             color = Color(0xFF292929)
         )
-
         Spacer(modifier = Modifier.height(6.dp))
 
         Text(
@@ -49,7 +47,6 @@ fun CartScreen(
             color = Color.Gray,
             fontSize = 14.sp
         )
-
         Spacer(modifier = Modifier.height(20.dp))
 
         if (cartItems.isEmpty()) {
@@ -100,7 +97,6 @@ fun CartScreen(
 
                 Spacer(modifier = Modifier.height(12.dp))
             }
-
             Spacer(modifier = Modifier.height(12.dp))
 
             // Bill Summary

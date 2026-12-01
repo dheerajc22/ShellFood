@@ -17,12 +17,10 @@ fun BottomNavigationBar(
         "Orders" to "📦",
         "Profile" to "👤"
     )
-
     NavigationBar(
         containerColor = Color.White
     ) {
         navigationItems.forEach { (label, emoji) ->
-
             NavigationBarItem(
                 selected = selectedItem == label,
                 onClick = {

@@ -1,4 +1,3 @@
-
 package com.shellfood.screens
 
 import androidx.compose.foundation.background
@@ -16,6 +15,8 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.shellfood.data.CartItem
 import com.shellfood.viewmodel.CartViewModel
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 
 private val CartOrange = Color(0xFFE86A16)
 
@@ -32,6 +33,7 @@ fun CartScreen(
     Column(
         modifier = Modifier
             .fillMaxWidth()
+            .verticalScroll(rememberScrollState())
             .padding(16.dp)
     ) {
         Text(
@@ -41,14 +43,12 @@ fun CartScreen(
             color = Color(0xFF292929)
         )
         Spacer(modifier = Modifier.height(6.dp))
-
         Text(
             text = "$itemCount items in your cart",
             color = Color.Gray,
             fontSize = 14.sp
         )
         Spacer(modifier = Modifier.height(20.dp))
-
         if (cartItems.isEmpty()) {
             Column(
                 modifier = Modifier

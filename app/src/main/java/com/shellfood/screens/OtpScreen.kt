@@ -35,7 +35,6 @@ fun OtpScreen(
     var errorMessage by remember {
         mutableStateOf("")
     }
-
     LaunchedEffect(generatedOtp) {
         remainingSeconds = 30
 
@@ -44,7 +43,6 @@ fun OtpScreen(
             remainingSeconds--
         }
     }
-
     Column(
         modifier = Modifier
             .fillMaxSize()
@@ -58,7 +56,6 @@ fun OtpScreen(
                 fontSize = 16.sp
             )
         }
-
         Spacer(modifier = Modifier.height(30.dp))
 
         Text(text = "🔐", fontSize = 48.sp)

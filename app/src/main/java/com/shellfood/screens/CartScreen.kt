@@ -53,17 +53,13 @@ fun CartScreen(
                 horizontalAlignment = Alignment.CenterHorizontally
             ) {
                 Text("🛒", fontSize = 65.sp)
-
                 Spacer(modifier = Modifier.height(16.dp))
-
                 Text(
                     text = "Your Cart is Empty!",
                     fontSize = 21.sp,
                     fontWeight = FontWeight.Bold
                 )
-
                 Spacer(modifier = Modifier.height(8.dp))
-
                 Text(
                     text = "Add some delicious food to get started.",
                     color = Color.Gray,

@@ -52,7 +52,6 @@ fun ShellFoodNavigation(
                 }
             )
         }
-
         composable(ShellFoodRoute.Phone.route) {
             PhoneNumberScreen(
                 onBackClick = { navController.popBackStack() },
@@ -63,7 +62,6 @@ fun ShellFoodNavigation(
                 }
             )
         }
-
         composable(ShellFoodRoute.Otp.route) {
             OtpScreen(
                 phoneNumber = phoneNumber,
@@ -79,7 +77,6 @@ fun ShellFoodNavigation(
                 }
             )
         }
-
         composable(ShellFoodRoute.LoginSuccess.route) {
             LoginSuccessfulScreen(
                 onEnterApplication = {
@@ -91,7 +88,6 @@ fun ShellFoodNavigation(
                 }
             )
         }
-
         composable(ShellFoodRoute.Home.route) {
             HomeScreen(
                 favoriteFoods = favoriteFoods,
@@ -102,11 +98,11 @@ fun ShellFoodNavigation(
                 orderViewModel = orderViewModel,
                 onOrderPlaced = { order ->
                     currentOrder = order
+                    selectedTab = "Home     "
                     navController.navigate(ShellFoodRoute.OrderConfirmation.route)
                 }
             )
         }
-
         composable(ShellFoodRoute.OrderConfirmation.route) {
             currentOrder?.let { order ->
                 OrderConfirmationScreen(

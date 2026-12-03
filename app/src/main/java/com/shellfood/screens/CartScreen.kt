@@ -94,11 +94,9 @@ fun CartScreen(
                         cartViewModel.removeFromCart(item.food.id)
                     }
                 )
-
                 Spacer(modifier = Modifier.height(12.dp))
             }
             Spacer(modifier = Modifier.height(12.dp))
-
             // Bill Summary
             Card(
                 modifier = Modifier.fillMaxWidth(),
@@ -115,9 +113,7 @@ fun CartScreen(
                         fontSize = 19.sp,
                         fontWeight = FontWeight.Bold
                     )
-
                     Spacer(modifier = Modifier.height(16.dp))
-
                     Row(
                         modifier = Modifier.fillMaxWidth(),
                         horizontalArrangement = Arrangement.SpaceBetween
@@ -125,11 +121,9 @@ fun CartScreen(
                         Text("Items ($itemCount)")
                         Text("₹$subtotal")
                     }
-
                     HorizontalDivider(
                         modifier = Modifier.padding(vertical = 14.dp)
                     )
-
                     Row(
                         modifier = Modifier.fillMaxWidth(),
                         horizontalArrangement = Arrangement.SpaceBetween
@@ -139,7 +133,6 @@ fun CartScreen(
                             fontSize = 17.sp,
                             fontWeight = FontWeight.Bold
                         )
-
                         Text(
                             text = "₹$subtotal",
                             fontSize = 19.sp,
@@ -147,9 +140,7 @@ fun CartScreen(
                             color = CartOrange
                         )
                     }
-
                     Spacer(modifier = Modifier.height(18.dp))
-
                     Button(
                         onClick = onCheckoutClick,
                         modifier = Modifier
@@ -168,9 +159,7 @@ fun CartScreen(
                     }
                 }
             }
-
             Spacer(modifier = Modifier.height(16.dp))
-
             OutlinedButton(
                 onClick = {
                     cartViewModel.clearCart()
@@ -186,7 +175,6 @@ fun CartScreen(
         }
     }
 }
-
 @Composable
 private fun CartItemCard(
     item: CartItem,
@@ -224,9 +212,7 @@ private fun CartItemCard(
                     fontSize = 34.sp
                 )
             }
-
             Spacer(modifier = Modifier.width(12.dp))
-
             Column(
                 modifier = Modifier.weight(1f)
             ) {
@@ -235,17 +221,13 @@ private fun CartItemCard(
                     fontWeight = FontWeight.Bold,
                     fontSize = 15.sp
                 )
-
                 Spacer(modifier = Modifier.height(5.dp))
-
                 Text(
                     text = "₹${item.food.price}",
                     color = CartOrange,
                     fontWeight = FontWeight.Bold
                 )
-
                 Spacer(modifier = Modifier.height(8.dp))
-
                 Row(
                     verticalAlignment = Alignment.CenterVertically
                 ) {
@@ -256,13 +238,11 @@ private fun CartItemCard(
                     ) {
                         Text("−")
                     }
-
                     Text(
                         text = "${item.quantity}",
                         modifier = Modifier.padding(horizontal = 12.dp),
                         fontWeight = FontWeight.Bold
                     )
-
                     OutlinedButton(
                         onClick = onIncrease,
                         contentPadding = PaddingValues(0.dp),
@@ -272,7 +252,6 @@ private fun CartItemCard(
                     }
                 }
             }
-
             Column(
                 horizontalAlignment = Alignment.End
             ) {
@@ -281,7 +260,6 @@ private fun CartItemCard(
                     fontWeight = FontWeight.Bold,
                     fontSize = 16.sp
                 )
-
                 TextButton(onClick = onRemove) {
                     Text(
                         text = "Remove",

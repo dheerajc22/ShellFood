@@ -13,6 +13,8 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.delay
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 
 private val ShellOrange = Color(0xFFFF6B00)
 private val ShellDark = Color(0xFF252525)
@@ -47,13 +49,14 @@ fun OtpScreen(
         modifier = Modifier
             .fillMaxSize()
             .background(ShellCream)
+            .verticalScroll(rememberScrollState())
             .padding(24.dp)
     ) {
         TextButton(onClick = onBackClick) {
             Text(
-                text = "← Back",
-                color = ShellOrange,
-                fontSize = 16.sp
+                text = "OTP: $generatedOtp",
+                color = Color.Gray,
+                fontSize = 13.sp
             )
         }
         Spacer(modifier = Modifier.height(30.dp))

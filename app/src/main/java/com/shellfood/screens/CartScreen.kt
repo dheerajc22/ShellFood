@@ -15,9 +15,6 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.shellfood.data.CartItem
 import com.shellfood.viewmodel.CartViewModel
-import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.verticalScroll
-
 private val CartOrange = Color(0xFFE86A16)
 
 @Composable
@@ -31,10 +28,9 @@ fun CartScreen(
     val itemCount = cartItems.sumOf { it.quantity }
 
     Column(
-        modifier = Modifier
-            .fillMaxWidth()
-            .verticalScroll(rememberScrollState())
-            .padding(16.dp)
+       modifier = Modifier
+           .fillMaxWidth()
+           .padding(16.dp)
     ) {
         Text(
             text = "My Cart 🛒",

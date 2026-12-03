@@ -12,6 +12,8 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 
 private val ShellOrange = Color(0xFFFF6B00)
 private val ShellDark = Color(0xFF252525)
@@ -29,6 +31,7 @@ fun PhoneNumberScreen(
         modifier = Modifier
             .fillMaxSize()
             .background(ShellCream)
+            .verticalScroll(rememberScrollState())
             .padding(24.dp)
     ) {
         TextButton(onClick = onBackClick) {
@@ -91,7 +94,8 @@ fun PhoneNumberScreen(
             onClick = {
                 onContinue(phoneNumber)
             },
-            enabled = phoneNumber.length == 10,
+            enabled = phoneNumber.length == 10 &&
+                    phoneNumber.first() in '6'..'9',
             modifier = Modifier
                 .fillMaxWidth()
                 .height(56.dp),

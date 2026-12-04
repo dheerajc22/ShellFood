@@ -34,7 +34,7 @@ private val ShellDarkColorScheme = darkColorScheme(
     onBackground = Color.White,
 
     surface = Color(0xFF333333),
-    onSurface = Color.Black
+    onSurface = Color.White
 )
 @Composable
 fun ShellFoodTheme(

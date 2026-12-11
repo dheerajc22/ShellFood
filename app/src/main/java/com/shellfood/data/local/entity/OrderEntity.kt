@@ -14,7 +14,7 @@ data class OrderEntity(
     val tax: Int,
     val totalAmount: Int,
 
-
+    val paymentMethod: String,
     val orderStatus: String,
 
     val orderDate: Long

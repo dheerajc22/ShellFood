@@ -26,6 +26,6 @@ data class OrderItemEntity(
     val description: String,
     val price: Int,
     val emoji: String,
-    val isVeg: Boolean,
-    val quantity: Int
+    val isVeg: Boolean
+
 )

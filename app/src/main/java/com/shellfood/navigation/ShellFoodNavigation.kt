@@ -56,7 +56,7 @@ fun ShellFoodNavigation(
             PhoneNumberScreen(
                 onBackClick = { navController.popBackStack() },
                 onContinue = { enteredNumber ->
-
+                    phoneNumber = enteredNumber
                     generatedOtp = (100000..999999).random().toString()
                     navController.navigate(ShellFoodRoute.Otp.route)
                 }

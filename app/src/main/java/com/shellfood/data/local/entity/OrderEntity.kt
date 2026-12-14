@@ -11,7 +11,7 @@ data class OrderEntity(
 
     val subtotal: Int,
     val deliveryFee: Int,
-    val tax: Int,
+    val tax: String,
     val totalAmount: Int,
 
     val paymentMethod: String,

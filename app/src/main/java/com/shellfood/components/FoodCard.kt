@@ -105,7 +105,7 @@ fun FoodCard(
                 horizontalAlignment = Alignment.CenterHorizontally
             ) {
                 Text(
-                    text = if (food.isVeg) "" else "🔴",
+                    text = if (food.isVeg) "🟢" else "🔴",
                     fontSize = 14.sp
                 )
                 IconButton(

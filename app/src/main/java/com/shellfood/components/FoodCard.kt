@@ -38,7 +38,7 @@ fun FoodCard(
         Row(
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(14.dp),
+                .padding(15.dp),
             verticalAlignment = Alignment.CenterVertically
         ) {
 

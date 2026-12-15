@@ -5,6 +5,6 @@ data class FoodItem(
     val name: String,
     val description: String,
     val price: Int,
-    val emoji: Int,
+    val emoji: String,
     val isVeg: Boolean
 )

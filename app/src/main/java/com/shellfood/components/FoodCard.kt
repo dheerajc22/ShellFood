@@ -112,7 +112,7 @@ fun FoodCard(
                     onClick = onFavoriteClick
                 ) {
                     Text(
-                        text = if (isFavorite) "❤️" else "♡",
+                        text = if (isFavorite) "❤" else "♡",
                         fontSize = 25.sp,
                         color = if (isFavorite) {
                             Color(0xFFE53935)

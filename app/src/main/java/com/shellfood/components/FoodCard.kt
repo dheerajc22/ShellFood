@@ -69,7 +69,7 @@ fun FoodCard(
                 Spacer(modifier = Modifier.height(4.dp))
                 Text(
                     text = food.description,
-                    fontSize = 13.sp,
+                    fontSize = 12.sp,
                     color = Color.Gray
                 )
                 Spacer(modifier = Modifier.height(8.dp))

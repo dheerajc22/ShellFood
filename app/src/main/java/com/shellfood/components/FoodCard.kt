@@ -32,7 +32,7 @@ fun FoodCard(
             containerColor = Color.White
         ),
         elevation = CardDefaults.cardElevation(
-            defaultElevation = 3.dp
+            defaultElevation = 4.dp
         )
     ) {
         Row(

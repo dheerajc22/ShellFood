@@ -29,7 +29,7 @@ fun FoodCard(
         modifier = Modifier.fillMaxWidth(),
         shape = RoundedCornerShape(18.dp),
         colors = CardDefaults.cardColors(
-            containerColor = Color.White
+            containerColor = Color.Black
         ),
         elevation = CardDefaults.cardElevation(
             defaultElevation = 2.dp
@@ -41,7 +41,6 @@ fun FoodCard(
                 .padding(15.dp),
             verticalAlignment = Alignment.CenterVertically
         ) {
-
             // Food Image
             Box(
                 modifier = Modifier
